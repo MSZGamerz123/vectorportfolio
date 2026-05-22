@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vectorrrr | Portfolio</title>
+    <meta
+      name="description"
+      content="Vectorrrr portfolio website with bold motion, immersive visuals, and a premium works showcase."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ===== Page Loader ===== -->
+    <div id="page-loader">
+      <div class="loader__content">
+        <div class="loader__logo">
+          <span class="loader__letter" style="--i:0">V</span>
+          <span class="loader__letter" style="--i:1">e</span>
+          <span class="loader__letter" style="--i:2">c</span>
+          <span class="loader__letter" style="--i:3">t</span>
+          <span class="loader__letter" style="--i:4">o</span>
+          <span class="loader__letter" style="--i:5">r</span>
+          <span class="loader__letter" style="--i:6">r</span>
+          <span class="loader__letter" style="--i:7">r</span>
+          <span class="loader__letter" style="--i:8">r</span>
+        </div>
+        <div class="loader__progress">
+          <div class="loader__progress-bar"></div>
+        </div>
+        <div class="loader__percent">0%</div>
+      </div>
+    </div>
+
+    <!-- ===== Particle Background ===== -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <div class="progress-bar" aria-hidden="true"></div>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#hero">
+        <span class="brand__mark"></span>
+        <span>Vectorrrr</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="editing.html">Animations</a>
+        <a href="websites.html">Websites</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal is-visible" id="hero">
+        <div class="hero__content">
+          <p class="eyebrow" data-scroll="fade-up">
+            <span class="eyebrow__pulse"></span>
+            Creative Developer • Motion Direction • Digital Design
+          </p>
+          <h1 class="hero__title" data-text-split>
+            Vectorrrr builds
+            <span class="hero__title-accent">alive</span>
+            digital experiences.
+          </h1>
+          <p class="hero__copy" data-scroll="fade-up" data-scroll-delay="200">
+            A bold one-page portfolio for a creator who wants sharp visuals,
+            premium polish, and smooth animation everywhere it matters.
+          </p>
+          <div class="hero__actions" data-scroll="fade-up" data-scroll-delay="350">
+            <a class="button button--primary" href="#work" data-magnetic>
+              <span>See Selected Work</span>
+            </a>
+            <a class="button button--ghost" href="#contact" data-magnetic>
+              <span>Start A Project</span>
+            </a>
+          </div>
+          <div class="hero__meta" data-scroll="fade-up" data-scroll-delay="500">
+            <div class="hero-stat">
+              <span class="hero-stat__label">Focus</span>
+              <strong>Design + Motion + Web</strong>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__label">Style</span>
+              <strong>Cinematic, clean, electric</strong>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__label">Ready for</span>
+              <strong>Case studies, reels, contact</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="orbital-card" data-depth="18">
+            <video class="project-card__video" src="videos/2025-09-05 20-32-54_1.mp4" autoplay loop muted playsinline style="border-radius: var(--radius-xl); opacity: 0.6; mix-blend-mode: screen;"></video>
+            <div class="orbital-card__grid" style="z-index: 2;"></div>
+            <div class="orbital-card__inner" style="z-index: 3;">
+              <p class="orbital-card__label">Current Positioning</p>
+              <h2>All-round creative presence with premium motion.</h2>
+              <div class="orbital-card__chips">
+                <span>Creative Dev</span>
+                <span>Visual Systems</span>
+                <span>Brand Energy</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-pill float-pill--one" data-depth="26">Scroll-reactive</div>
+          <div class="float-pill float-pill--two" data-depth="22">Modern Showcase</div>
+          <div class="float-pill float-pill--three" data-depth="30">Pro Grade Motion</div>
+          <div class="hero-glow hero-glow--lime" data-depth="12"></div>
+          <div class="hero-glow hero-glow--cyan" data-depth="8"></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Creative specialties">
+        <div class="ticker__track">
+          <span>Portfolio Direction</span>
+          <span>Motion Graphics</span>
+          <span>Creative Development</span>
+          <span>Visual Storytelling</span>
+          <span>Web Experiences</span>
+          <span>Brand Presentation</span>
+          <span>Portfolio Direction</span>
+          <span>Motion Graphics</span>
+          <span>Creative Development</span>
+          <span>Visual Storytelling</span>
+          <span>Web Experiences</span>
+          <span>Brand Presentation</span>
+        </div>
+      </section>
+
+      <!-- ===== Divider ===== -->
+      <div class="section-divider"></div>
+
+      <section class="section" id="work">
+        <div class="section-heading" data-scroll="fade-up">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Show your best pieces in a layout that already feels expensive.</h2>
+          <p>
+            These cards are designed as showcase slots. Swap in your real
+            project names, links, visuals, and descriptions whenever you're
+            ready.
+          </p>
+        </div>
+
+        <div class="projects">
+          <article class="project-card" data-tilt data-scroll="fade-right" data-scroll-delay="0">
+            <div class="project-card__visual">
+              <span class="project-card__tag">Motion Ready</span>
+              <video class="project-card__video" src="videos/Map ani_1.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__index">Case Study 01</p>
+              <h3>Dual Location Map Animation</h3>
+              <p>
+                A high-energy, cinematic map sequence smoothly transitioning between two key locations. Built to give viewers a clear and engaging sense of scale and geography.
+              </p>
+              <div class="project-card__chips">
+                <span>Map Animation</span>
+                <span>Motion Graphics</span>
+                <span>Cinematic</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tilt data-scroll="fade-left" data-scroll-delay="100">
+            <div class="project-card__visual">
+              <span class="project-card__tag">Motion Ready</span>
+              <video class="project-card__video" src="videos/playerteam.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__index">Case Study 02</p>
+              <h3>Dynamic Team Introduction</h3>
+              <p>
+                An impactful and stylized character animation showcasing the entire squad. Featuring synchronized motion, vibrant lighting, and seamless camera work to elevate the team's presence.
+              </p>
+              <div class="project-card__chips">
+                <span>Character Animation</span>
+                <span>Team Showcase</span>
+                <span>Sound Sync</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tilt data-scroll="fade-right" data-scroll-delay="0">
+            <div class="project-card__visual">
+              <span class="project-card__tag">Server Promo</span>
+              <video class="project-card__video" src="videos/server12334545 - blur_1.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__index">Case Study 03</p>
+              <h3>Server Feature Animation</h3>
+              <p>
+                A highly engaging promotional animation designed to highlight the best features of a multiplayer server. It blends gameplay elements with professional motion graphics for maximum hype.
+              </p>
+              <div class="project-card__chips">
+                <span>Server Promo</span>
+                <span>Action Editing</span>
+                <span>Visual Effects</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tilt data-scroll="fade-left" data-scroll-delay="100">
+            <div class="project-card__visual">
+              <span class="project-card__tag">Work for VDPlayz</span>
+              <video class="project-card__video" src="videos/2025-09-05 20-32-54_1.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__index">Case Study 04</p>
+              <h3>VD Playz Full Intro Edit</h3>
+              <p>
+                A comprehensive, high-octane intro sequence crafted specifically for VD Playz. Designed to grab attention instantly with hard-hitting transitions, custom titles, and intense sound design.
+              </p>
+              <div class="project-card__chips">
+                <span>Intro Sequence</span>
+                <span>Content Creator</span>
+                <span>Fast-Paced</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tilt data-scroll="scale" data-scroll-delay="0">
+            <div class="project-card__visual">
+              <span class="project-card__tag">Latest Work</span>
+              <video class="project-card__video" src="videos/pc_1.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__index">Case Study 05</p>
+              <h3>High-Impact PC Edit</h3>
+              <p>
+                A visually stunning showcase featuring precision editing, dramatic transitions, and punchy sound design. Built for maximum engagement and a cinematic feel.
+              </p>
+              <div class="project-card__chips">
+                <span>PC Edit</span>
+                <span>Cinematic</span>
+                <span>Precision Cuts</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Divider ===== -->
+      <div class="section-divider"></div>
+
+      <section class="section section--split" id="about">
+        <div class="section-heading section-heading--compact" data-scroll="fade-up">
+          <p class="eyebrow">About Vectorrrr</p>
+          <h2>Built to feel creative-first and credible at the same time.</h2>
+          <p>
+            This page mixes visual energy with clean structure so it can work as
+            a serious professional portfolio while still standing out.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-panel" data-scroll="fade-right">
+            <p class="about-panel__label">What this site says</p>
+            <h3>You care about craft, rhythm, detail, and presence.</h3>
+            <p>
+              The design language is made to position you like someone who can
+              direct a look, build an experience, and present work with
+              confidence.
+            </p>
+          </article>
+
+          <div class="capability-list">
+            <article class="capability-card" data-scroll="fade-left" data-scroll-delay="0">
+              <p class="capability-card__index">01</p>
+              <h3>Design Presence</h3>
+              <p>Strong typography, layered surfaces, and a premium visual voice.</p>
+            </article>
+            <article class="capability-card" data-scroll="fade-left" data-scroll-delay="120">
+              <p class="capability-card__index">02</p>
+              <h3>Motion Energy</h3>
+              <p>Hover depth, reveals, pointer reactions, and ambient movement.</p>
+            </article>
+            <article class="capability-card" data-scroll="fade-left" data-scroll-delay="240">
+              <p class="capability-card__index">03</p>
+              <h3>Professional Structure</h3>
+              <p>Clear sections for work, process, positioning, and contact.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Divider ===== -->
+      <div class="section-divider"></div>
+
+      <section class="section" id="process">
+        <div class="section-heading" data-scroll="fade-up">
+          <p class="eyebrow">Process</p>
+          <h2>An all-rounder setup for showing how you think, not only what you make.</h2>
+          <p>
+            Use this section to communicate your workflow, creative approach, or
+            how you take an idea from rough concept to polished output.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-scroll="scale" data-scroll-delay="0">
+            <span>01</span>
+            <h3>Discover</h3>
+            <p>Define the mood, the audience, the visual angle, and the result that matters.</p>
+          </article>
+          <article class="process-card" data-scroll="scale" data-scroll-delay="120">
+            <span>02</span>
+            <h3>Design</h3>
+            <p>Shape typography, color, composition, and structure until it carries a signature.</p>
+          </article>
+          <article class="process-card" data-scroll="scale" data-scroll-delay="240">
+            <span>03</span>
+            <h3>Animate</h3>
+            <p>Add movement that supports the idea instead of distracting from it.</p>
+          </article>
+          <article class="process-card" data-scroll="scale" data-scroll-delay="360">
+            <span>04</span>
+            <h3>Deliver</h3>
+            <p>Present the final work in a way that feels polished, ready, and memorable.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Divider ===== -->
+      <div class="section-divider"></div>
+
+      <section class="section" id="contact">
+        <div class="contact-panel" data-scroll="blur">
+          <p class="eyebrow">Contact</p>
+          <h2>Vectorrrr is ready to turn attention into impact.</h2>
+          <p>
+            Replace the placeholder details below with your real email, socials,
+            and booking link, and this becomes a ready-to-share portfolio hub.
+          </p>
+          <div class="contact-actions">
+            <a class="button button--primary" href="mailto:vortexgamerz2706@gmail.com" data-magnetic>
+              <span>Email Vectorrrr</span>
+            </a>
+            <a class="button button--ghost" href="https://discordapp.com/users/not_vector_" data-magnetic target="_blank">
+              <span>Discord: not_vector_</span>
+            </a>
+          </div>
+          <div class="contact-strip">
+            <span>vortexgamerz2706@gmail.com</span>
+            <span>Discord: not_vector_</span>
+            <span>Available for work</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>All works Belong to Vector</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
